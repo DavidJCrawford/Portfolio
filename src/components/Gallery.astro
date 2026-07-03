@@ -1,5 +1,6 @@
 ---
 import PieceCard from './PieceCard.astro';
+import BrainCard from './BrainCard.astro';
 import { getExhibition } from '../lib/pieces';
 
 // The homepage shows only `featured` pieces — curation is the point (spec.md §2).
@@ -15,6 +16,7 @@ const total = pieces.length;
     </header>
 
     <div class="grid">
+      <BrainCard />
       {pieces.map((piece) => <PieceCard piece={piece} />)}
     </div>
   </div>

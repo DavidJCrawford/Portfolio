@@ -1,0 +1,126 @@
+---
+// The permanent brain tile: leads the exhibition (top-left), same form factor as a
+// PieceCard but subtly distinct — a lucide-brain icon where a piece shows only text,
+// and a live note/link count (baked at build from the graph itself) in the meta slot.
+import { withBase } from '../lib/url';
+import { getBrainGraph } from '../lib/brainGraph';
+
+const { nodes, links } = getBrainGraph();
+---
+
+<article class="card block">
+  <a class="unstyled card-link" href={withBase('brain')}>
+    <div class="card-top">
+      <p class="eyebrow">The Brain · Live</p>
+      <svg
+        class="brain-icon"
+        xmlns="http://www.w3.org/2000/svg"
+        width="32"
+        height="32"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+        <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+        <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+        <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" />
+        <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+        <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+        <path d="M19.938 10.5a4 4 0 0 1 .585.396" />
+        <path d="M6 18a4 4 0 0 1-1.967-.516" />
+        <path d="M19.967 17.484A4 4 0 0 1 18 18" />
+      </svg>
+      <h3 class="card-title">Explore the Brain</h3>
+      <p class="card-dek">The ideas behind the writing, published as a living knowledge graph — readable by people and agents alike.</p>
+    </div>
+    <div class="card-foot">
+      <p class="card-meta">
+        <span>{nodes.length} notes</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>{links.length} links</span>
+      </p>
+      <p class="card-action">Explore <span aria-hidden="true">→</span></p>
+    </div>
+  </a>
+</article>
+
+<style>
+  /* Mirrors PieceCard's tile exactly; the icon is the quiet tell that this one
+     is a place, not a piece. */
+  .card { transition: background var(--dur) var(--ease); }
+
+  .card-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: clamp(300px, 22vw, 380px);
+    padding: clamp(var(--space-5), 2.4vw, var(--space-6)) clamp(var(--space-4), 1.8vw, var(--space-5));
+    height: 100%;
+  }
+  .card-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .brain-icon {
+    margin-top: var(--space-2);
+    color: var(--ink);
+    transition: color var(--dur) var(--ease);
+  }
+  .card-title {
+    font-family: var(--display);
+    font-size: var(--fs-h3);
+    font-weight: 700;
+    letter-spacing: -0.018em;
+    text-wrap: balance;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.16em;
+    text-decoration-color: transparent;
+    transition: text-decoration-color var(--dur) var(--ease);
+  }
+  .card-dek {
+    font-style: italic;
+    color: var(--ink-soft);
+    max-width: 32ch;
+    line-height: 1.4;
+    font-size: 0.975rem;
+  }
+  .card-foot {
+    margin-top: auto;
+    padding-top: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    align-items: center;
+  }
+  .card-meta {
+    font-family: var(--mono);
+    font-size: var(--fs-label);
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    display: flex;
+    gap: var(--space-2);
+    align-items: baseline;
+  }
+  .dot { color: var(--rule-strong); }
+  .card-action {
+    font-family: var(--mono);
+    font-size: var(--fs-label);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink);
+  }
+
+  .card:hover { background: var(--paper-hover); }
+  .card-link:hover .card-title { text-decoration-color: var(--accent); }
+  .card-link:hover .card-action { color: var(--accent); }
+  .card-link:hover .brain-icon { color: var(--accent); }
+</style>
