@@ -1,0 +1,3 @@
+# Log
+
+- **2026-07-04** — Created the `agentic-sdlc` brain to back [The Auditor and the Agent](https://davidjcrawford.github.io/Portfolio/writing/the-auditor-and-the-agent/) (originally researched June 2025): [Same Rules, New Author](./concepts/same-rules-new-author.md) as the frame (the five criteria don't move; extend controls, don't invent frameworks), [Every Line Has a Human Owner](./concepts/every-line-has-an-owner.md) for accountability, and [Compliance as an Accelerant](./concepts/compliance-as-accelerant.md) for the silver lining. Third article bundle after `ai-in-security` and `ai-impact`; links into the [site brain](../site/index.md) rather than repeating it.

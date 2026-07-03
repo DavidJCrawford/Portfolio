@@ -4,7 +4,7 @@ okf_version: "0.1"
 
 # Portfolio — Site Brain
 
-An [Open Knowledge Format](https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf) (OKF v0.1) bundle — the ideas behind this site, published so people and agents can understand its context. This is the `brains/site/` bundle; concepts are markdown files and relationships are ordinary markdown links. Other subjects live in sibling bundles under `brains/` — for instance, a brain that backs a specific article (see [ai-in-security](../ai-in-security/) and [ai-impact](../ai-impact/)). Implementation lives in the project's `spec.md` and `DESIGN.md`.
+An [Open Knowledge Format](https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf) (OKF v0.1) bundle — the ideas behind this site, published so people and agents can understand its context. This is the `brains/site/` bundle; concepts are markdown files and relationships are ordinary markdown links. Other subjects live in sibling bundles under `brains/` — for instance, a brain that backs a specific article (see [ai-in-security](../ai-in-security/), [ai-impact](../ai-impact/) and [agentic-sdlc](../agentic-sdlc/)). Implementation lives in the project's `spec.md` and `DESIGN.md`.
 
 Start with **[The Through-Line](./concepts/the-through-line.md)** — the single idea everything ladders up to — or **[David J Crawford](./people/david-j-crawford.md)** for who's behind it. This brain is also explorable as an interactive [node graph](./technical/brain-graph.md) at `/brain`.
 
