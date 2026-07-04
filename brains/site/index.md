@@ -43,7 +43,7 @@ How the site is actually built — start with **[Architecture & Stack](./technic
 
 - **Foundations** — [Architecture & Stack](./technical/architecture.md) · [Design Tokens](./technical/design-tokens.md) · [Typography](./technical/typography.md) · [Block Layout](./technical/block-layout.md)
 - **Content** — [Content Model & Ordering](./technical/content-model.md)
-- **Interaction** — [Liquid Comet Cursor](./technical/liquid-cursor.md) · [Glitch Wordmark](./technical/glitch-wordmark.md) · [Progressive Enhancement & Accessibility](./technical/progressive-enhancement.md)
+- **Interaction** — [Liquid Comet Cursor](./technical/liquid-cursor.md) · [Glitch Wordmark](./technical/glitch-wordmark.md) · [Progressive Enhancement & Accessibility](./technical/progressive-enhancement.md) · [Living-Graph Interface Patterns](./technical/living-graph-patterns.md)
 - **Delivery** — [Deployment & Base Path](./technical/deployment.md) · [The Brain (OKF Bundle)](./technical/the-okf-brain.md) · [The Brain Graph](./technical/brain-graph.md)
 - **Agents** — [Agent Legibility](./technical/agent-legibility.md)
 

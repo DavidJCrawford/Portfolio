@@ -25,6 +25,7 @@ The site reads its own brain: the graph, the served notes, and the agent-readabl
 # Related
 
 - [The Brain (OKF Bundle)](./the-okf-brain.md)
+- [Living-Graph Interface Patterns](./living-graph-patterns.md)
 - [Read the Brain Live](../decisions/read-the-brain-live.md)
 - [Knowledge as Leverage](../concepts/knowledge-as-leverage.md)
 - [Liquid Comet Cursor](./liquid-cursor.md)

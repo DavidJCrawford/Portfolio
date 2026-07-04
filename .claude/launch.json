@@ -4,13 +4,32 @@
     {
       "name": "portfolio",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 4321
     },
     {
       "name": "profile",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "../davidjcrawford.github.io"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "../davidjcrawford.github.io"
+      ],
+      "port": 4321
+    },
+    {
+      "name": "stewardship",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "../data-stewardship"
+      ],
       "port": 4321
     }
   ]
