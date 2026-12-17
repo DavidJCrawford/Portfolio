@@ -6,7 +6,7 @@ import type { CollectionEntry } from 'astro:content';
 
 interface Props { entry: CollectionEntry<'projects'> }
 const { entry } = Astro.props;
-const { title, dek, year, role, stack, links } = entry.data;
+const { title, dek, year, role, stack, links, cta } = entry.data;
 
 // A museum-placard masthead of metadata (DESIGN.md §6).
 const placard = [
@@ -65,6 +65,12 @@ const schema = [
         <slot />
       </Prose>
 
+      {cta && (
+        <aside class="cta measure">
+          <a class="unstyled cta-link" href={cta.href}>{cta.label} →</a>
+        </aside>
+      )}
+
       <footer class="endnote measure">
         <a class="unstyled back" href={withBase('#exhibition')}>← Back to the exhibition</a>
       </footer>
@@ -107,6 +113,26 @@ const schema = [
   .links { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 
   .rule { margin-block: var(--space-5); max-width: var(--measure); margin-inline: auto; }
+  /* Closing call to action: one paper block, the hero's jump-link inside it. */
+  .cta {
+    margin-inline: auto;
+    margin-top: var(--space-6);
+    padding: var(--space-5) var(--space-4);
+    background: var(--paper);
+    text-align: center;
+  }
+  .cta-link {
+    font-family: var(--mono);
+    font-size: var(--fs-label);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+    transition: color var(--dur) var(--ease);
+  }
+  .cta-link:hover { color: var(--accent); }
+  .cta + .endnote { margin-top: var(--space-5); }
   .endnote { margin-inline: auto; margin-top: var(--space-7); }
   .back {
     font-family: var(--mono);

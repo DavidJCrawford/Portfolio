@@ -35,6 +35,7 @@ const projects = defineCollection({
     order: z.number().optional(),
     accent,
     links: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
+    cta: z.object({ label: z.string(), href: z.string() }).optional(), // one closing call to action
   }),
 });
 
